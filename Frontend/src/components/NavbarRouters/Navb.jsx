@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import '../Css/nav.css'
 export default function NavUl() {
   return (
     <nav>
@@ -7,10 +8,25 @@ export default function NavUl() {
           <Link to={""}>Home</Link>
         </li>
         <li>
-          <Link to={"market"}>market</Link>
+          <Link to={"new"}>New</Link>
         </li>
         <li>
-          <Link to={"contact"}>contact</Link>
+          <Link to={"women"}>Women</Link>
+        </li>
+        <li>
+          <Link to={"men"}>Men</Link>
+        </li>
+        <li>
+          <Link to={"kids"}>Kids</Link>
+        </li>
+        <li>
+          <Link to={"brands"}>Brands</Link>
+        </li>
+        <li>
+          <Link to={"Gifts"}>Gifts</Link>
+        </li>
+        <li>
+          <Link to={"contact"}>Contact</Link>
         </li>
       </ul>
     </nav>

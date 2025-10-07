@@ -7,7 +7,12 @@ export default function Navbar() {
       <NavUl />
       <Routes>
         <Route path="" element={<pagesRouter.Home />} />
-        <Route path="market" element={<pagesRouter.Makert />} />
+        <Route path="new" element={<pagesRouter.New />} />
+        <Route path="women" element={<pagesRouter.Women />} />
+        <Route path="men" element={<pagesRouter.Home />} />
+        <Route path="kids" element={<pagesRouter.Kids/>} />
+        <Route path="brands" element={<pagesRouter.Brands />} />
+        <Route path="Gifts" element={<pagesRouter.Gifts/>} />
         <Route path="contact" element={<pagesRouter.Contact />} />
       </Routes>
     </Router>
